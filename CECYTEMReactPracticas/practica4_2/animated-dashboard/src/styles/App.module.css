@@ -1,0 +1,19 @@
+@import './variables.module.css';
+.app {
+display: flex;
+min-height: 100vh;
+background-color: var(--bg-color);
+color: var(--text-color);
+transition: background-color 0.3s ease;
+}
+.mainContent {
+flex: 1;
+padding: 2rem;
+margin-left: 250px; /* Ajuste para el sidebar */
+}
+@media (max-width: 768px) {
+.mainContent {
+margin-left: 0;
+padding: 1rem;
+ }
+}

@@ -1,0 +1,48 @@
+.toggleContainer {
+position: fixed;
+top: 1rem;
+left: 1rem;
+z-index: 1000;
+}
+.switch {
+width: 70px;
+height: 36px;
+background: #eaf1ff;
+border-radius: 18px;
+border: 2px solid #4f8cff;
+position: relative;
+display: flex;
+align-items: center;
+cursor: pointer;
+transition: background 0.3s, border 0.3s;
+box-shadow: 0 2px 16px 0 rgba(79, 140, 255, 0.10);
+outline: none;
+}
+.switch.theme-animate {
+animation: themeFade 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+}
+.switch[data-theme=”dark”] {
+background: #222e3c;
+border-color: #90caf9;
+}
+.switchKnob {
+position: absolute;
+top: 3px;
+left: 4px;
+width: 30px;
+height: 30px;
+background: #fff;
+border-radius: 50%;
+box-shadow: 0 2px 8px #4f8cff44;
+transition: left 0.3s, background 0.3s, color 0.3s;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 1.3rem;
+color: #4f8cff;
+}
+.switch[data-theme=”dark”] .switchKnob {
+left: 34px;
+background: #111a24;
+color: #ffd600;
+}
